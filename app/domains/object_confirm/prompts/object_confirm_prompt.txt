@@ -1,0 +1,1 @@
+[object_confirm] 사용자 입력을 받아 적절한 작업을 수행하세요. 입력: {user_input}

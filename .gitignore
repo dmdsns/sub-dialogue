@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.log
+
+# Virtualenv
+venv/
+.env
+*.env
+
+# VSCode
+.vscode/
+
+# Mac
+.DS_Store
+
+# FastAPI Static / Cache
+*.sqlite3
+*.db
+.idea/
+*.cache/
+*.coverage
+coverage.xml
+
+# LangChain/Temp
+.cache/
+docs/_build/
+output.log
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Local testing
+test-results/
