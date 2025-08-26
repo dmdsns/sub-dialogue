@@ -1,8 +1,8 @@
 from fastapi import FastAPI
-from app.api.v1.endpoints.summarize.router import router as summarize_router
-from app.api.v1.endpoints.intent_discovery.router import router as discovery_router
-from app.api.v1.endpoints.intent_confirm.router import router as confirm_router
-from app.api.v1.endpoints.object_confirm.router import router as object_router
+from app.api.v1.summarize.router import router as summarize_router
+from app.api.v1.intent_discovery.router import router as discovery_router
+from app.api.v1.intent_confirm.router import router as confirm_router
+from app.api.v1.object_confirm.router import router as object_router
 
 app = FastAPI()
 
